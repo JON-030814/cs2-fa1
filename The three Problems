@@ -1,0 +1,99 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyM6a6LMi7lH/SzRAM5qW/Zg",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/JON-030814/cs2-fa1/blob/main/The%20three%20Problems\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#problemo 1\n",
+        "import math\n",
+        "\n",
+        "x1 = int(input(\"Enter le value for x1: \"))\n",
+        "x2 = int(input(\"Enter another le value for x2: \"))\n",
+        "y1 = int(input(\"Enter another le value for y1: \"))\n",
+        "y2 = int(input(\"Enter another le value for y2: \"))\n",
+        "\n",
+        "\n",
+        "distance = math.sqrt((x2 - x1)**2 + (y2 - y1)**2)\n",
+        "\n",
+        "print(f\"The le distance of le points are le: {distance}\")"
+      ],
+      "metadata": {
+        "id": "Wr4qdplzmkRO"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#problemo 2\n",
+        "import math\n",
+        "\n",
+        "r = int(input(\"Enter le radius of the circle: \"))\n",
+        "\n",
+        "area = math.pi * r**2\n",
+        "\n",
+        "print(f\"The area of le circle is: {area}\")"
+      ],
+      "metadata": {
+        "id": "oyUUnHOWm1uN"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#problemo 3\n",
+        "import math\n",
+        "\n",
+        "a = int(input(\"Enter le value for a: \"))\n",
+        "b = int(input(\"Enter le value for b: \"))\n",
+        "\n",
+        "hypotenuse = math.sqrt(a**2 + b**2)\n",
+        "\n",
+        "print(f\"le hypotenuse of le triangle is: {hypotenuse}\")\n",
+        "\n"
+      ],
+      "metadata": {
+        "id": "ny7WiACQnfWu"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "UMvN1bVPo5fW"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
