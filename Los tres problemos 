@@ -1,0 +1,142 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyM6a6LMi7lH/SzRAM5qW/Zg",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/JON-030814/cs2-fa1/blob/main/Los%20tres%20problemos%20\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#problemo 1\n",
+        "import math\n",
+        "\n",
+        "x1 = int(input(\"Enter le value for x1: \"))\n",
+        "x2 = int(input(\"Enter another le value for x2: \"))\n",
+        "y1 = int(input(\"Enter another le value for y1: \"))\n",
+        "y2 = int(input(\"Enter another le value for y2: \"))\n",
+        "\n",
+        "\n",
+        "distance = math.sqrt((x2 - x1)**2 + (y2 - y1)**2)\n",
+        "\n",
+        "print(f\"The le distance of le points are le: {distance}\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Wr4qdplzmkRO",
+        "outputId": "b982ac92-07e8-4731-e42b-c3d824c838a7"
+      },
+      "execution_count": 18,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the value for x1: 5\n",
+            "Enter the value for x2: 8\n",
+            "Enter the value for y1: 9\n",
+            "Enter the value for y2: 6\n",
+            "The distance between the 2 points is: 4.242640687119285\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#problemo 2\n",
+        "import math\n",
+        "\n",
+        "r = int(input(\"Enter le radius of the circle: \"))\n",
+        "\n",
+        "area = math.pi * r**2\n",
+        "\n",
+        "print(f\"The area of le circle is: {area}\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "oyUUnHOWm1uN",
+        "outputId": "c3564c48-a17b-46d3-ec08-9c72ff00e092"
+      },
+      "execution_count": 19,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the radius of the circle: 5\n",
+            "The area of the circle is: 78.53981633974483\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#problemo 3\n",
+        "import math\n",
+        "\n",
+        "a = int(input(\"Enter le value for a: \"))\n",
+        "b = int(input(\"Enter le value for b: \"))\n",
+        "\n",
+        "hypotenuse = math.sqrt(a**2 + b**2)\n",
+        "\n",
+        "print(f\"le hypotenuse of le triangle is: {hypotenuse}\")\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "ny7WiACQnfWu",
+        "outputId": "fecfdf99-0de8-48ae-8617-8580b415b74c"
+      },
+      "execution_count": 21,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter le value for a: 3\n",
+            "Enter le value for b: 4\n",
+            "le hypotenuse of the triangle is: 5.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "UMvN1bVPo5fW"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
